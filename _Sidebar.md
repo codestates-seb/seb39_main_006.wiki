@@ -27,8 +27,7 @@
 
 <br>
 
-## 라이센스 -->
-
+## 라이센스 
 <!-- Stack Icon Refernces -->
 
 [js]:https://github.com/bizbaeja/bizbaeja/blob/main/svg/js.svg
