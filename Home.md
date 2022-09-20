@@ -27,7 +27,7 @@
 
 <br>
 
-## 라이센스 -->
+## 라이센스 
 
 <!-- Stack Icon Refernces -->
 
