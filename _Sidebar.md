@@ -1,6 +1,6 @@
 ### Hitch Hiker
 - [Home](https://github.com/codestates-seb/seb39_main_006/wiki)
-- [What is Hich Hiker?]
+- [Introduce Our Service]
 - [Introduce Our Team](https://github.com/codestates-seb/seb39_main_006/wiki/Introduce-Our-Team)
 - [Commit Rule](https://github.com/codestates-seb/seb39_main_006/wiki/Commit-Rule)
 
