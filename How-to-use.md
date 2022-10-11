@@ -79,7 +79,7 @@
 </details>
 
 <details>
-<summary>참여자를 추방 혹은 참여자가 직접 참여를 취소할 수 있습니다. 이 때, 참여자에게 알림이 갑니다.</summary>
+<summary>참여자를 추방 혹은 참여자가 직접 참여를 취소할 수 있습니다. 이 때, 해당 참여자에게 알림이 갑니다.</summary>
 <div markdown="1">
 
 ![참여 취소](https://user-images.githubusercontent.com/43122133/195161942-fe5c849e-d869-44f0-9df6-6fe8454fadb2.gif)
