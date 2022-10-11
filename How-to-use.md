@@ -2,7 +2,9 @@
 
 <details>
 <summary>회원가입</summary>
+<div>
 ![회원가입](https://user-images.githubusercontent.com/43122133/195153338-ab58daa5-0843-4067-be77-c2bf1f44bd6b.gif)
+</div>
 </details>
 
 <details>
