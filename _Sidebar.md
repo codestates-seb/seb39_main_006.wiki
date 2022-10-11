@@ -6,6 +6,7 @@
 
 ### Software Requirements
 - [Service Requirements](https://github.com/codestates-seb/seb39_main_006/wiki/Service-Requirements)
+- [Tecnologies Used](https://github.com/codestates-seb/seb39_main_006/wiki/Technologies-Used)
 - [Design & Figma](https://github.com/codestates-seb/seb39_main_006/wiki/Design-&-Figma)
 - [ERD](https://github.com/codestates-seb/seb39_main_006/wiki/ERD)
 - [API Document](https://github.com/codestates-seb/seb39_main_006/wiki/API-Document)
