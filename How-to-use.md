@@ -5,6 +5,8 @@
 - 회원가입
     
 ![ezgif.com-gif-maker (2).gif](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/eea9050c-8f15-4e15-824d-057a1b2ec0ec/ezgif.com-gif-maker_(2).gif)
+![회원가입](https://user-images.githubusercontent.com/43122133/195156515-016e7c08-4215-4a6f-9953-e59306c8ae95.gif)
+
     
 - 로그인
     1. 일반 로그인
