@@ -2,11 +2,11 @@
 
 <details>
 <summary>회원가입</summary>
+<div markdown="1">
 
-<div markdown=1>
 ![회원가입](https://user-images.githubusercontent.com/43122133/195153338-ab58daa5-0843-4067-be77-c2bf1f44bd6b.gif)
-</div>
 
+</div>
 </details>
 
 <details>
