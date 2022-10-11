@@ -1,3 +1,4 @@
 ## Image
-![간트차트 1](https://user-images.githubusercontent.com/43122133/195139529-9d7dcd17-06ff-4ff7-aa2b-564fa7d406fc.png)
-![간트차트 2](https://user-images.githubusercontent.com/43122133/195139537-b227753a-538a-4568-ba58-34b8c60ac07c.png)
+
+![간트차트 1](https://user-images.githubusercontent.com/43122133/195139873-99c6865e-d0d2-4c93-9482-fc0a18832a80.png)
+![간트차트 2](https://user-images.githubusercontent.com/43122133/195139951-6db44686-b1c8-41ee-abc6-18944674ed18.png)
