@@ -2,55 +2,105 @@
 
 ***토글을 눌러 기능별 시연을 확인할 수 있습니다***
 
-- 회원가입
-    
-![ezgif.com-gif-maker (2).gif](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/eea9050c-8f15-4e15-824d-057a1b2ec0ec/ezgif.com-gif-maker_(2).gif)
+<details>
+<summary>회원가입</summary>
+<div markdown="1">
+
 ![회원가입](https://user-images.githubusercontent.com/43122133/195156515-016e7c08-4215-4a6f-9953-e59306c8ae95.gif)
 
+</div>
+</details>
     
-- 로그인
-    1. 일반 로그인
+
+<details>
+<summary>로그인</summary>
+<div markdown="1">
+
+- ![로그인](https://user-images.githubusercontent.com/43122133/195157414-2364eeda-e26c-4fe7-b2b4-21bab85ebecc.gif)
+
+- ![소셜로그인](https://user-images.githubusercontent.com/43122133/195160915-60dfa922-889b-4ac0-aad1-bbc01fc8fffd.gif)
+
+</div>
+</details>
+
         
-        ![ezgif.com-gif-maker (4).gif](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c4366039-ffc2-4197-90d6-20dbf8c92e6e/ezgif.com-gif-maker_(4).gif)
-        
-    2. 소셜 로그인
-        
-        ![ezgif.com-gif-maker (3).gif](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/3b5235d2-7528-4730-b2aa-a19ab3c20ae2/ezgif.com-gif-maker_(3).gif)
-        
-- 게시글 작성
+<details>
+<summary>게시글 작성</summary>
+<div markdown="1">
+
+![게시글 작성](https://user-images.githubusercontent.com/43122133/195161056-6802c378-e575-4fa4-8e85-b74e7bf152e9.gif)
+
+</div>
+</details>
     
-    ![ezgif.com-gif-maker (5).gif](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/0a72a99b-5d99-4c78-963d-09aaa113d827/ezgif.com-gif-maker_(5).gif)
-    
-- 게시글 수정
-    
-    ![ezgif.com-gif-maker (6).gif](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/3e6cebba-4c08-4a13-a612-d5cfa434ff37/ezgif.com-gif-maker_(6).gif)
-    
-- 게시글 북마크
-    
-    ![ezgif.com-gif-maker (7).gif](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1d6970a8-8041-4985-bd34-5252abbd3ca6/ezgif.com-gif-maker_(7).gif)
-    
-- 게시글 검색, 필터, 정렬 - 새로고침해도 유지         (링크를 보냈을때는 아닌듯 → 쿼리파라미터 사용)
-    
-    ![ezgif.com-gif-maker (8).gif](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/50586d65-326f-4d8d-8b8c-3db636e1aa51/ezgif.com-gif-maker_(8).gif)
-    
-- 매칭 CRUD
-    1. 매칭 생성 -> 게시글 작성자에게 알림 -> 메세지를 눌러서 게시글로 이동(알림 읽음처리)
-        
-        ![ezgif.com-gif-maker (9).gif](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1b5ae07f-c344-4c61-816a-ac552692433f/ezgif.com-gif-maker_(9).gif)
-        
-    2. 게시글 작성자가 매칭 확인 - 수락, 거절
-        
-        ![ezgif.com-gif-maker (10).gif](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e7632e69-64e2-445f-8007-6e5911b4cb7f/ezgif.com-gif-maker_(10).gif)
-        
-    3. 참여자는 추방 혹은 탈퇴할 수 있음
-        
-        ![ezgif.com-gif-maker (11).gif](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/8bb77a76-780a-44cb-a04a-9833cdcb7b19/ezgif.com-gif-maker_(11).gif)
-        
-- 마이페이지
-    1. 유저 정보 수정
-        
-        ![ezgif.com-gif-maker (12).gif](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/09169002-31c1-4029-a7f3-99163a26306c/ezgif.com-gif-maker_(12).gif)
-        
-    2. 내 정보 확인
-        
-        ![ezgif.com-gif-maker (13).gif](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/129a7754-07d1-43f1-bf67-de2fb69218ab/ezgif.com-gif-maker_(13).gif)
+<details>
+<summary>게시글 수정</summary>
+<div markdown="1">
+
+![게시글 수정](https://user-images.githubusercontent.com/43122133/195161543-27ade6ea-ba8e-4e63-9b78-7fe0ce1d26ca.gif)
+
+</div>
+</details>
+
+<details>
+<summary>게시글 북마크</summary>
+<div markdown="1">
+
+![북마크](https://user-images.githubusercontent.com/43122133/195161664-7d239f20-8076-4429-9882-e2b7152e4466.gif)
+
+</div>
+</details>
+
+<details>
+<summary>게시글 검색 및 정렬</summary>
+<div markdown="1">
+
+![게시글 검색 및 정렬](https://user-images.githubusercontent.com/43122133/195161782-89fef3d1-f8d7-4df7-b4df-d66787cccfac.gif)
+
+</div>
+</details>
+
+<details>
+<summary>매칭 신청</summary>
+<div markdown="1">
+
+![매칭 신청](https://user-images.githubusercontent.com/43122133/195161854-892892c9-586f-4157-aba0-f165bf4d9bdb.gif)
+
+</div>
+</details>
+
+<details>
+<summary>매칭 수락 혹은 거절</summary>
+<div markdown="1">
+
+![매칭 수락 혹은 거절](https://user-images.githubusercontent.com/43122133/195161879-346270e7-75ad-4e13-b936-e62a92807f0e.gif)
+
+</div>
+</details>
+
+<details>
+<summary>참여 취소</summary>
+<div markdown="1">
+
+![참여 취소](https://user-images.githubusercontent.com/43122133/195161942-fe5c849e-d869-44f0-9df6-6fe8454fadb2.gif)
+
+</div>
+</details>
+
+<details>
+<summary>내 정보 확인</summary>
+<div markdown="1">
+
+![내 정보 확인](https://user-images.githubusercontent.com/43122133/195161976-79a40be3-f1bd-46c6-997a-5f7e14c1e032.gif)
+
+</div>
+</details>
+
+<details>
+<summary>유저 정보 수정</summary>
+<div markdown="1">
+
+![유저 정보 수정](https://user-images.githubusercontent.com/43122133/195162033-c15d7872-5eac-43d9-8c13-970fb3e2d9db.gif)
+
+</div>
+</details>
