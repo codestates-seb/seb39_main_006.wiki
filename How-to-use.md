@@ -2,7 +2,7 @@
 
 <details>
 <summary>회원가입</summary>
-![회원가입]
+![회원가입](https://user-images.githubusercontent.com/43122133/195153338-ab58daa5-0843-4067-be77-c2bf1f44bd6b.gif)
 </details>
 
 <details>
@@ -76,7 +76,7 @@
 
 [참여 취소]:https://user-images.githubusercontent.com/43122133/195153335-15babe08-39cc-42e4-9c8c-c7d62fe03218.gif
 
-[회원가입]:https://user-images.githubusercontent.com/43122133/195153338-ab58daa5-0843-4067-be77-c2bf1f44bd6b.gif
+[회원가입]:
 
 [게시글 검색 및 정렬]:https://user-images.githubusercontent.com/43122133/195153341-604e9b68-2b2f-4c8d-b95f-ba63800b0e25.gif
 
