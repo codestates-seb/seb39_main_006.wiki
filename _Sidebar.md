@@ -10,4 +10,5 @@
 - [Design & Figma](https://github.com/codestates-seb/seb39_main_006/wiki/Design-&-Figma)
 - [ERD](https://github.com/codestates-seb/seb39_main_006/wiki/ERD)
 - [API Document](https://github.com/codestates-seb/seb39_main_006/wiki/API-Document)
+- [API Flowchart](https://github.com/codestates-seb/seb39_main_006/wiki/API-Flowchart)
 - [Gantt Chart](https://github.com/codestates-seb/seb39_main_006/wiki/Gantt-Chart)
