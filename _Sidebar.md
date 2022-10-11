@@ -1,7 +1,7 @@
 ### Hitch Hiker
 - [Home](https://github.com/codestates-seb/seb39_main_006/wiki)
 - [How to use]
-- [Our Team](https://github.com/codestates-seb/seb39_main_006/wiki/Introduce-Our-Team)
+- [Our Team](https://github.com/codestates-seb/seb39_main_006/wiki/Our-Team)
 - [Commit Rule](https://github.com/codestates-seb/seb39_main_006/wiki/Commit-Rule)
 
 ### Software Requirements
